@@ -1,12 +1,12 @@
 {
   "name": "openclaw-secret-providers",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Exec secret provider scripts for OpenClaw — Azure Key Vault, macOS Keychain, 1Password",
   "license": "MIT",
   "author": "Barry Schneider",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Arry8/openclaw-secret-providers.git"
+    "url": "git+https://github.com/Arry8/openclaw-secret-providers.git"
   },
   "keywords": [
     "openclaw",
@@ -20,7 +20,7 @@
     "node": ">=18"
   },
   "bin": {
-    "openclaw-secrets": "./bin/openclaw-secrets.cjs"
+    "openclaw-secrets": "./bin/openclaw-secrets.js"
   },
   "files": [
     "bin/",
